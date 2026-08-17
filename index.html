@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Profile Setup Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-wrap">
+      <section class="profile-card" aria-labelledby="form-title">
+        <h1 id="form-title" class="sr-only">Developer Profile Setup Form</h1>
+
+        <div class="form-layout">
+          <form class="profile-form" action="#" method="get" novalidate>
+            <div class="field-group">
+              <label for="full-name">Display Name</label>
+              <input
+                id="full-name"
+                name="full-name"
+                type="text"
+                placeholder="How should your name appear?"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="full-name-hint"
+              />
+              <p id="full-name-hint" class="field-hint">
+                Use your real name for account verification.
+              </p>
+            </div>
+
+            <div class="field-group">
+              <label for="email">Work Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                value="john@doe.com"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-invalid="true"
+                aria-describedby="email-error"
+              />
+              <p id="email-error" class="field-error" role="alert">
+                This email is already linked to another account
+              </p>
+            </div>
+
+            <div class="field-group">
+              <label for="password">Create Password</label>
+              <div class="input-with-button">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  placeholder="xxxxxxxx"
+                  autocomplete="new-password"
+                  required
+                  aria-required="true"
+                  aria-describedby="password-hint"
+                />
+                <button
+                  type="button"
+                  class="icon-button"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                  aria-controls="password"
+                  title="Show password"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M12 5C6.5 5 2.2 8.5 1 12c1.2 3.5 5.5 7 11 7s9.8-3.5 11-7c-1.2-3.5-5.5-7-11-7Zm0 11.3A4.3 4.3 0 1 1 12 7.7a4.3 4.3 0 0 1 0 8.6Zm0-6.8a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <p id="password-hint" class="field-hint">
+                Use 8+ characters with letters and numbers.
+              </p>
+            </div>
+
+            <div class="field-group">
+              <label for="confirm-password">Confirm Password</label>
+              <div class="input-with-button">
+                <input
+                  id="confirm-password"
+                  name="confirm-password"
+                  type="password"
+                  placeholder="xxxxxxxx"
+                  autocomplete="new-password"
+                  required
+                  aria-required="true"
+                  aria-describedby="confirm-password-hint"
+                />
+                <button
+                  type="button"
+                  class="icon-button"
+                  aria-label="Show confirm password"
+                  aria-pressed="false"
+                  aria-controls="confirm-password"
+                  title="Show confirm password"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M12 5C6.5 5 2.2 8.5 1 12c1.2 3.5 5.5 7 11 7s9.8-3.5 11-7c-1.2-3.5-5.5-7-11-7Zm0 11.3A4.3 4.3 0 1 1 12 7.7a4.3 4.3 0 0 1 0 8.6Zm0-6.8a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <p id="confirm-password-hint" class="field-hint">
+                Re-enter your password to avoid typos.
+              </p>
+            </div>
+
+            <button type="submit" class="submit-button">Save Profile</button>
+          </form>
+
+          <aside class="progress-panel" aria-labelledby="progress-title">
+            <div
+              class="progress-ring-wrap"
+              role="img"
+              aria-label="Developer profile completeness is 65 percent"
+            >
+              <svg
+                class="progress-ring"
+                viewBox="0 0 120 120"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle class="ring-bg" cx="60" cy="60" r="48" />
+                <circle class="ring-progress" cx="60" cy="60" r="48" />
+              </svg>
+              <p class="ring-value">65%</p>
+            </div>
+
+            <h2 id="progress-title">Developer Profile Progress</h2>
+
+            <section
+              class="checklist-box"
+              aria-label="Profile completion checklist"
+            >
+              <h3 class="sr-only">Checklist</h3>
+              <ul class="checklist">
+                <li class="is-complete">Verify Account Email</li>
+                <li class="is-complete">Add Roadmap Milestone</li>
+                <li class="is-complete">Complete Public Bio</li>
+                <li>Publish Your First Project</li>
+                <li>Connect with Collaborators</li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
